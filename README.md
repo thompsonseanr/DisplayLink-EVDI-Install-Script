@@ -97,7 +97,7 @@ This script is a fun, straightforward, and old-school [no vibes&trade;](https://
 ```
 xbps-install -S xbps-install -S dkms libdrm libdrm-devel zstd pkg-config zip unzip wget
 ```
-**Fedora 44:**    
+**Fedora:**    
 ```
 dnf install dkms libdrm libdrm-devel kernel-devel kernel-headers zstd wget
 ```
